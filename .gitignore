@@ -1,0 +1,28 @@
+# Python bytecode & caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local Database Files
+*.db
+fallback_aqi.db
+
+# Sensitive credentials
+.env
+.env.*
+!.env.example
+*.key
+nginx/*.pem
+
+# Nginx temporary runtime logs & files
+nginx/logs/
+nginx/temp/
+logs/
+temp/
+
+# Virtual Environment & CLI binaries
+venv/
+render.exe
+cli_*
+CHANGELOG.md

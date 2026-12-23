@@ -10,7 +10,7 @@
 
 # AeroSense AQI Project
 
-An air-quality project with a FastAPI backend and React frontend. The frontend in this repository is an interview/code-review build with a deliberately different UI from the production website; it retains the live pollutant data path and AQI calculation logic but is not a pixel-identical copy or complete production frontend.
+An air-quality project with a FastAPI backend and React frontend. The frontend in this repository is only different from the original website; it retains the live pollutant data path and AQI calculation logic but is not a pixel-identical copy or complete production frontend. The original website is available at <https://aerosense-dashboard.onrender.com/>.
 
 ## Run locally
 
